@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+.superpowers/
+mlp_spiral_test.ipynb
+decision_boundary.png
